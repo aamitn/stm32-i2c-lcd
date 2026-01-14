@@ -40,7 +40,7 @@ extern "C" {
 #if __has_include("stm32f1xx_hal.h")
     #include "stm32f1xx_hal.h"
 #elif __has_include("stm32f3xx_hal.h")
-    #include "stm32f4xx_hal.h"
+    #include "stm32f3xx_hal.h"
 #elif __has_include("stm32f4xx_hal.h")
     #include "stm32f4xx_hal.h"
 #elif __has_include("stm32c0xx_hal.h")
